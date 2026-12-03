@@ -1,0 +1,87 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host httpbin.org:443 was resolved.
+* IPv6: 2600:1f18:2da1:d402:54c2:29a8:4a48:2547, 2600:1f18:2da1:d400:5c03:f07e:e0be:7edd, 2600:1f18:2da1:d401:3bc4:1b7d:6e3d:8acb
+* IPv4: 44.209.237.184, 54.172.45.38, 3.221.253.123
+*   Trying [2600:1f18:2da1:d402:54c2:29a8:4a48:2547]:443...
+*   Trying 44.209.237.184:443...
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [1566 bytes data]
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [15 bytes data]
+* TLSv1.3 (IN), TLS handshake, Unknown (25):
+{ [2414 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [79 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [52 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [52 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / x25519 / id-ecPublicKey
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: CN=httpbin.hbin02.postmanlabs.com
+*  start date: Nov  5 19:21:40 2026 GMT
+*  expire date: Feb  3 19:21:39 2027 GMT
+*  subjectAltName: host "httpbin.org" matched cert's "httpbin.org"
+*  issuer: C=US; O=Let's Encrypt; CN=YE2
+*  SSL certificate verify ok.
+*   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA384
+*   Certificate level 1: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+*   Certificate level 2: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+*   Certificate level 3: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+* Connected to httpbin.org (44.209.237.184) port 443
+* using HTTP/2
+* [HTTP/2] [1] OPENED stream for https://httpbin.org/get
+* [HTTP/2] [1] [:method: GET]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: httpbin.org]
+* [HTTP/2] [1] [:path: /get]
+* [HTTP/2] [1] [user-agent: curl/8.14.1]
+* [HTTP/2] [1] [accept: */*]
+} [5 bytes data]
+> GET /get HTTP/2
+> Host: httpbin.org
+> User-Agent: curl/8.14.1
+> Accept: */*
+> 
+* Request completely sent off
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [230 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [230 bytes data]
+< HTTP/2 200 
+< access-control-allow-credentials: true
+< access-control-allow-origin: *
+< access-control-expose-headers: Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate
+< content-length: 202
+< content-type: application/json
+< x-content-type-options: nosniff
+< date: Thu, 03 Dec 2026 04:06:01 GMT
+< 
+{ [202 bytes data]
+100   202  100   202    0     0    354      0 --:--:-- --:--:-- --:--:--   354
+* Connection #0 to host httpbin.org left intact
+{
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Host": "httpbin.org",
+    "User-Agent": "curl/8.14.1"
+  },
+  "method": "GET",
+  "origin": "201.105.109.67",
+  "url": "https://httpbin.org/get"
+}
